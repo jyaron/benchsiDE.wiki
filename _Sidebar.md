@@ -23,6 +23,7 @@
 - [Patterns and clustering](Patterns-and-Clustering)
 - [Heatmaps](Heatmaps)
 - [Co-expression](Co-expression-and-Hubs)
+- [Sample traits](Sample-Traits)
 
 **Comparing datasets**
 - [Cross-dataset comparison](Cross-Dataset-Comparison)
