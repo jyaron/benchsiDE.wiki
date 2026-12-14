@@ -30,6 +30,7 @@
 - [Orthologs and families](Orthologs-and-Homology-Families)
 
 **Output**
+- [Autopilot](Autopilot)
 - [Figures and exports](Figures-and-Exports)
 - [Sessions and reports](Sessions-Reports-and-Methods-Text)
 - [Validation](Validation-and-Self-Test)

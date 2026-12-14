@@ -39,6 +39,7 @@ This knowledgebase explains what each part of the application does, how it is co
 
 ## Output and reproducibility
 
+- [Autopilot](Autopilot)
 - [Figures and exports](Figures-and-Exports)
 - [Sessions, reports and methods text](Sessions-Reports-and-Methods-Text)
 - [Validation and self-test](Validation-and-Self-Test)
